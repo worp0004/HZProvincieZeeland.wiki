@@ -4,7 +4,6 @@ Het **Zeeland 2050 Living Digital Twin Platform** is een open-source innovatiepr
 
 Het platform combineert een **Svelte web-interface** met een **Godot 3D Game Engine**, ruimtelijke **Zeeland Data** en de tool **Lea** om beleidsmakers, bestuurders en inwoners interactief ruimtelijke toekomstscenario's te laten ontwerpen en simuleren in 3D Middelburg.
 
----
 
 ### 👥 Het Team
 * **Damian de Ruijter** (Studentnummer: 00096869)
@@ -17,10 +16,4 @@ Het platform combineert een **Svelte web-interface** met een **Godot 3D Game Eng
 * **Adviseurs:** Tim en Erik (Provincie Zeeland)
 * **Onderwijsinstelling:** HZ University of Applied Sciences (HZ Nexus)
 
----
 
-### 🔗 Snelkoppelingen
-* [📋 Requirements & MoSCoW](Requirements-&-MoSCoW)
-* [📖 User Stories](User-Stories)
-* [🏗️ Architectuur & Tech Stack](Architectuur-&-Tech-Stack)
-* [🚀 Getting Started](Getting-Started-&-Git-Workflow)
